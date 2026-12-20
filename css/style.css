@@ -1,0 +1,32 @@
+body {
+    background-color: #fdf8f3;
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+}
+
+.card {
+    border: none;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    transition: transform 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+}
+
+.hero {
+    background: linear-gradient(135deg, #8B0000, #d93636);
+    color: white;
+    padding: 60px 20px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.btn-magaria {
+    background-color: #8B0000;
+    color: white;
+    border: none;
+}
+.btn-magaria:hover {
+    background-color: #6b0000;
+    color: white;
+}
